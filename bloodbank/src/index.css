@@ -1,0 +1,342 @@
+/* ===== WHOLE PAGE ===== */
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f4f4f4;
+  display:flex;
+  justify-content: center;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.auth-container{
+  width:80%;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+/* ===== LOGIN / SIGNUP BOX ===== */
+.auth-box{
+  width:400px;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0px 10px 25px rgba(0,0,0,0.3);
+  text-align:center;
+  animation:popup 0.4s ease;
+}
+/* ===== TITLE ===== */
+.auth-box h1{
+  color:#8b0000;
+  margin-bottom:30px;
+  font-size:38px;
+}
+/* ===== TEXTFIELDS ===== */
+.auth-box .MuiTextField-root{
+  width:100%;
+  margin-bottom:20px;
+}
+/* ===== BUTTON ===== */
+.auth-btn{
+  width:100%;
+  padding:12px !important;
+  font-size:18px !important;
+  background:#8b0000 !important;
+  margin-top:10px !important;
+}
+.auth-btn:hover{
+  background:#c00000 !important;
+}
+/* ===== SMALL TEXT ===== */
+.auth-text{
+  margin-top:20px;
+  font-size:16px;
+}
+/* ===== LINK ===== */
+.auth-link{
+  color:#8b0000;
+  font-weight:bold;
+  cursor:pointer;
+  text-decoration:none;
+}
+.auth-link:hover{
+  text-decoration:underline;
+}
+/* ===== ANIMATION ===== */
+@keyframes popup{
+  from{
+    transform:scale(0.7);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+/* ===== MAIN DASHBOARD ===== */
+.dashboard-container{
+  display:flex;
+  height:100vh;
+  overflow: hidden;
+}
+/* ===== SIDEBAR ===== */
+.sidebar{
+  width:240px !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  min-width: 260px !important;
+  background-color: #1a1d2e;
+  color:white;
+  margin-top: 65px;
+  height: 90vh;
+}
+
+
+.sidebar h2 {
+  color: #ff4d4d;
+  margin-top :50px;;
+  text-align:center;
+  margin-bottom:20px;
+  font-size:28px;
+}
+
+.menu-button{
+  padding:15px;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+  display:flex;
+  width: 100%;
+  margin-bottom: 10px;
+  background-color: transparent;
+  color: #adb5bd;
+  text-align: left !important;
+  align-items: center;
+  gap:8px;
+}
+
+.menu-button:hover{
+  background-color: #e63946;
+  color: white;
+
+}
+
+
+/* ===== MAIN CONTENT ===== */
+
+.main-content{
+  flex:1;
+  padding:50px;
+  overflow-y:hidden;
+  background-color: #f4f7f6;
+  justify-content: center;
+  flex-grow:1 !important;
+  margin-left: 240px;
+  width:calc(100%-240px)
+}
+
+.data-display{
+  background:white;
+  padding:25px;
+  box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  margin:60px;
+}
+
+.notification-box{
+  width:350px;
+  background: white;
+  padding:20px;
+  margin-top: 20px;
+  border-left: 6px solid crimson;
+  border-radius:15px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0,2);
+  position:fixed;
+  top: 80px;
+  right:400px;
+  z-index:1000; 
+}
+.notification-card{
+  background:#f9f9f9;
+  padding:12px;
+  border-left: 5px solid crimson;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+/* ===== TABLE ===== */
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#8b0000;
+}
+.MuiTableContainer-root{
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0,0.1) !important;
+  margin-top:15px !important;
+}
+.MuiTableCell-head{
+  color: white !important;
+  font-weight:100 !important;
+  text-align: center !important;
+  
+}
+.MuiTableCell-root{
+  border-bottom: 1px solid #e0e0e0 !important;
+  font-size: 14px;
+  text-align: center !important;
+}
+
+td{
+  padding:18px;
+  text-align:center;
+  border-bottom:1px solid #ddd;
+  font-size:18px;
+  font-weight: bold;
+  color:#333333;
+
+}
+
+tr:hover{
+  background:#f3f3f3;
+}
+
+
+/* ===== OVERLAY ===== */
+
+
+.overlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100vh;
+  background:rgba(0,0,0,0.6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+  backdrop-filter:blur(3px);
+}
+
+
+/* ===== EDIT POPUP ===== */
+
+.edit-form{
+  width:400px;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0px 10px 30px rgba(0,0,0,0.3);
+  animation:popup 0.3s ease;
+}
+
+.edit-form h2{
+  text-align:center;
+  color:#8b0000;
+  margin-bottom:20px;
+}
+
+
+/* ===== TEXTFIELDS ===== */
+
+
+.edit-form .MuiTextField-root{
+  width:100%;
+  margin-bottom:15px;
+}
+
+
+/* ===== POPUP BUTTONS ===== */
+
+
+.popup-buttons{
+  display:flex;
+  justify-content:space-between;
+  margin-top:20px;
+}
+
+
+/* ===== ANIMATION ===== */
+@keyframes popup{
+  from{
+    transform:scale(0.7);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+
+
+h5 {
+  color:rgb(85, 83, 83);
+  font-weight: 400;
+  line-height: 10%;
+}
+h3{
+  color:black;
+}
+h4{
+  color:red;
+  font-weight:500;
+  line-height:10%;
+}
+
+
+
+/* right side */ 
+
+.data-display h1{
+  margin: 60px;;
+  color: #ad0000;
+  text-align: center;
+  line-height: normal;
+}
+.data-display h2{
+  margin-top: 20px;
+  color:#ad0000
+}
+
+/*add donor*/
+.overlay{
+  position:fixed;
+  top: 0;
+  left:0;
+  width: 100%;
+  height:100vh;
+  background-color: rgba(0, 0, 0,0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.add-form{
+  background-color: white;
+  padding: 30px;
+  width: 500px;
+  border-radius: 10px;
+  box-shadow:0px 0px 10px black;
+}
+.edit-form{
+  background-color: white;
+  padding: 30px;
+  width: 500px;
+  border-radius: 10px;
+  box-shadow:0px 0px 10px black;
+}
